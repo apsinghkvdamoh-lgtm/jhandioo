@@ -1,0 +1,267 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | KV SRM Sonipat</title>
+    <meta name="description" content="Get in touch with KV SRM Sonipat. View our address, telephone lines, office hours, and interactive FAQ accordions.">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo" id="header-logo">
+                <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <span>KV SRM Sonipat</span>
+            </a>
+            
+            <nav class="nav" id="main-navigation">
+                <a href="index.html" class="nav-link" id="nav-home">Home</a>
+                <a href="about.html" class="nav-link" id="nav-about">About Us</a>
+                <a href="academics.html" class="nav-link" id="nav-academics">Academics</a>
+                <a href="admissions.html" class="nav-link" id="nav-admissions">Admissions</a>
+                <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+                <a href="admissions.html" class="btn btn-primary" id="nav-btn-apply" style="padding: 0.5rem 1.25rem; font-size: 0.9rem;">Apply Now</a>
+            </nav>
+
+            <button class="menu-toggle" id="menu-mobile-toggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- CONTACT HERO -->
+    <section class="about-hero" id="contact-hero-section">
+        <div class="container">
+            <span class="subtitle" style="color: var(--accent-light);">Location & Support</span>
+            <h1>Get In Touch</h1>
+            <p>Connect with our Sonipat campus to schedule tours, clear billing questions, or contact hostel parents.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT INFO & FORM -->
+    <section class="section" id="contact-details-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Left Column: Info Cards -->
+                <div class="contact-info-cards">
+                    <!-- Address Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <div class="contact-details">
+                            <h3>Our Campus Address</h3>
+                            <p>Rajiv Gandhi Education City, Sonipat, Haryana, 131029, India</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Phone Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                        <div class="contact-details">
+                            <h3>Call Us Directly</h3>
+                            <p>Reception desk: +91 130 220 4567<br>Mobile/Admissions: +91 98765 43210</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Email Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                        <div class="contact-details">
+                            <h3>Email Support</h3>
+                            <p>General Queries: info@kvsrmsonipat.edu.in<br>Admissions Desk: admissions@kvsrmsonipat.edu.in</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Hours Card -->
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+                        <div class="contact-details">
+                            <h3>School Office Hours</h3>
+                            <p>Monday – Saturday: 8:30 AM – 4:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Inquiry Form -->
+                <div class="form-box" style="margin: 0; max-width: 100%;">
+                    <form id="contact-form-element">
+                        <div class="form-group">
+                            <label for="contact-name">Full Name *</label>
+                            <input type="text" id="contact-name" required placeholder="Vijay Kumar">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Email Address *</label>
+                            <input type="email" id="contact-email" required placeholder="vijay@yahoo.co.in">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-subject">Inquiry Subject *</label>
+                            <select id="contact-subject" required>
+                                <option value="" disabled selected>Choose Subject</option>
+                                <option value="general">General Registration Inquiry</option>
+                                <option value="academic">Board Curriculum & Exams</option>
+                                <option value="hostel">Hostel Accommodation & Dining</option>
+                                <option value="transport">Bus Routes & Transport</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-message">Your Message *</label>
+                            <textarea id="contact-message" required placeholder="Write your message here..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP CONTAINER -->
+    <section class="section section-alternate" id="contact-map" style="padding-top: 4rem; padding-bottom: 4rem;">
+        <div class="container">
+            <div style="height: 350px; background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border-radius: 20px; box-shadow: var(--shadow-lg); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: white; position: relative; overflow: hidden; border: 1px solid var(--border-color);">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: url('assets/images/about_campus.png') center/cover no-repeat; opacity: 0.15;"></div>
+                <div style="position: relative; z-index: 2; padding: 2rem;">
+                    <div style="width: 70px; height: 70px; background-color: rgba(20, 184, 166, 0.2); color: var(--accent-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.25rem; margin: 0 auto 1.5rem; box-shadow: var(--shadow-glow);">
+                        <i class="fa-solid fa-map-pin"></i>
+                    </div>
+                    <h2 style="color: white; margin-bottom: 0.5rem; font-size: 1.75rem;">Interactive Sonipat Campus Map</h2>
+                    <p style="color: #94a3b8; max-width: 500px; margin: 0 auto 1.5rem; font-size: 0.95rem;">Locate hosteling wings, laboratories, the central mess, yoga deck, and cricket grounds.</p>
+                    <a href="#" class="btn btn-primary" onclick="event.preventDefault(); alert('Sonipat Campus 3D map viewer loading... (Mockup Action)')">Launch Map Viewer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQS ACCORDION -->
+    <section class="section" id="contact-faqs">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subtitle">Got Questions?</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common school policy and residential questions.</p>
+            </div>
+            
+            <div class="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What are the school timings?</span>
+                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>School begins daily at 8:30 AM with morning assembly and national boards prep. Normal dismissal is at 3:30 PM. Sports training and coaching for cricket, tennis, and swimming run until 5:00 PM.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer school bus transportation across Sonipat?</span>
+                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. We operate GPS-monitored buses covering major routes in Sonipat including Rajpur Road, Jakhan, Premnagar, Sahastradhara Road, Dharampur, and ISBT. Transport fees are calculated annually based on distance.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>From which classes are hostel boarding facilities available?</span>
+                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We provide comfortable residential boarding facilities for boys and girls from Class 6 onwards. Hostels have dedicated wardens, air-conditioned study rooms, 24x7 security, and medical personnel on call.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can parents visit students in hostels?</span>
+                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. Parents are permitted to visit their children on designated second weekends of the month. Holiday leaves during Diwali, Dussehra, and winter vacation must be coordinated with the hostel warden in advance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1 -->
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: var(--text-light); margin-bottom: 1.5rem;">
+                        <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <span>KV SRM Sonipat</span>
+                    </a>
+                    <p>KV SRM Sonipat prepares students for CBSE Board examinations, focusing on outstanding character, Indian heritage values, and global growth.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Col 2 -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3 -->
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links" style="pointer-events: none;">
+                        <li><i class="fa-solid fa-location-dot" style="margin-right: 0.5rem; color: var(--accent-light);"></i> Rajiv Gandhi Education City, Sonipat, Haryana, 131029, India</li>
+                        <li><i class="fa-solid fa-phone" style="margin-right: 0.5rem; color: var(--accent-light);"></i> +91 130 220 4567</li>
+                        <li><i class="fa-solid fa-envelope" style="margin-right: 0.5rem; color: var(--accent-light);"></i> admissions@kvsrmsonipat.edu.in</li>
+                    </ul>
+                </div>
+                
+                <!-- Col 4 -->
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p style="margin-bottom: 1.5rem;">Subscribe to our newsletter to receive updates on school events, admissions, and exam schedules.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required aria-label="Email Address">
+                        <button type="submit" class="btn btn-primary" style="border-radius: 10px; padding: 0.85rem;"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 KV SRM Sonipat. All rights reserved.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
